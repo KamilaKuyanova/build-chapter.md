@@ -22,7 +22,7 @@ if (sv && sv.check) $('#pass').innerHTML = [['Ошибок распознава�
   order.forEach((k, i) => kind[k] = i < C.found ? 'e' : i < C.errors ? 'm' : 'g');
   $('#dots').innerHTML = order.map((_, i) => `<i class="${kind[i]}" style="--d:${(i % 8) * 5 + Math.floor(i / 8)}"></i>`).join('');
 }
-{ // репетиция на контрольной главе, минуты из PLAYBOOK.md
+{ // репетиция на контрольной главе, минуты из docs/PLAYBOOK.md
   const R = [['Слой и проверка', 0, 6], ['Задания', 6, 1], ['Сценарии анимаций', 7, 3], ['Рендер анимаций', 10, 5, 1], ['Сценарий ролика', 10, 2], ['Рендер шортса', 12, 3, 1], ['Курс и проверки', 15, 1]], all = 16;
   $('#tl').innerHTML = R.map((r, i) => `<div class="rv" style="--d:${i * .7}"><span>${r[0]}</span><s><i class="${r[3] ? 'bgd' : ''}" style="--a:${r[1] / all};--b:${r[2] / all};--d:${i}"></i></s><b>${r[2]} мин</b></div>`).join('');
 }

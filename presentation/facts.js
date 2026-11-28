@@ -5,8 +5,8 @@ window.FACTS = {
   "claims": 563,
   "tasks": 112,
   "loops": 56,
-  "units": 656,
-  "covered": 656,
+  "units": 626,
+  "covered": 626,
   "scan": 115
  },
  "train": [
@@ -20,8 +20,8 @@ window.FACTS = {
    "claims": 199,
    "tasks": 38,
    "loops": 11,
-   "units": 178,
-   "covered": 178,
+   "units": 165,
+   "covered": 165,
    "scan": 44
   },
   {
@@ -34,8 +34,8 @@ window.FACTS = {
    "claims": 181,
    "tasks": 37,
    "loops": 19,
-   "units": 357,
-   "covered": 357,
+   "units": 345,
+   "covered": 345,
    "scan": 43
   },
   {
@@ -48,8 +48,8 @@ window.FACTS = {
    "claims": 183,
    "tasks": 37,
    "loops": 26,
-   "units": 121,
-   "covered": 121,
+   "units": 116,
+   "covered": 116,
    "scan": 28
   }
  ],
@@ -64,8 +64,8 @@ window.FACTS = {
    "claims": 198,
    "tasks": 25,
    "loops": 4,
-   "units": 306,
-   "covered": 306,
+   "units": 338,
+   "covered": 338,
    "scan": 23
   },
   {
@@ -78,8 +78,8 @@ window.FACTS = {
    "claims": 89,
    "tasks": 21,
    "loops": 6,
-   "units": 167,
-   "covered": 167,
+   "units": 177,
+   "covered": 177,
    "scan": 9
   },
   {
@@ -92,8 +92,8 @@ window.FACTS = {
    "claims": 60,
    "tasks": 18,
    "loops": 0,
-   "units": 44,
-   "covered": 44,
+   "units": 50,
+   "covered": 50,
    "scan": 2
   },
   {
@@ -106,8 +106,8 @@ window.FACTS = {
    "claims": 110,
    "tasks": 18,
    "loops": 0,
-   "units": 115,
-   "covered": 115,
+   "units": 118,
+   "covered": 118,
    "scan": 8
   }
  ],
@@ -119,6 +119,45 @@ window.FACTS = {
   "weighted": 90
  },
  "videos": [
+  {
+   "id": "basarygin_kick",
+   "chapter": "basarygin",
+   "format": "short",
+   "sec": 67.9,
+   "check": {
+    "voice": "onwK4e9ZLuTAKqWW03F9 (elevenlabs, облако, наружу уходит только текст сценария)",
+    "fallback_voice": "ru_RU-dmitri-medium (piper)",
+    "wpm": 121.2,
+    "lufs": -16.2,
+    "sync_max_s": 0.01,
+    "sync_note": "по меткам слов: от начала слота фразы до её первого слова и от последнего звука до конца слота",
+    "asr_wer": 0.066,
+    "asr_note": "faster-whisper small, локально; слов 122, расхождений 8; синхрон по услышанным словам, фраз 12 из 12",
+    "asr_errors": [
+     "пополз → попал",
+     "вверх → сверх",
+     "— → в",
+     "превентор → привентор",
+     "долото → долота",
+     "превентора → привентора",
+     "не → —",
+     "мгновенно → немгновенно"
+    ],
+    "asr_terms_lost": [
+     "превентора",
+     "плашек"
+    ],
+    "asr_sync_s": 0.63,
+    "check_by_ear": [
+     "превентора",
+     "самоприток",
+     "ротора",
+     "плашек",
+     "приёмной"
+    ]
+   },
+   "prediction": "Превентор закрывают сразу, пока долото бурит и насосы качают?"
+  },
   {
    "id": "basniev_response",
    "chapter": "basniev",
@@ -191,6 +230,44 @@ window.FACTS = {
     ]
    },
    "prediction": "Если в песчанике вместо солёной воды нефть, станет ли сопротивление максимальным?"
+  },
+  {
+   "id": "slatt_delta",
+   "chapter": "slatt",
+   "format": "long",
+   "sec": 132.4,
+   "check": {
+    "voice": "onwK4e9ZLuTAKqWW03F9 (elevenlabs, облако, наружу уходит только текст сценария)",
+    "fallback_voice": "ru_RU-dmitri-medium (piper)",
+    "wpm": 131.7,
+    "lufs": -16.2,
+    "sync_max_s": 0.01,
+    "sync_note": "по меткам слов: от начала слота фразы до её первого слова и от последнего звука до конца слота",
+    "asr_wer": 0.026,
+    "asr_note": "faster-whisper small, локально; слов 265, расхождений 7; синхрон по услышанным словам, фраз 21 из 21",
+    "asr_errors": [
+     "— → у",
+     "— → стива",
+     "устьевые → и",
+     "— → лопасти",
+     "лопастей → и",
+     "тысячи → —",
+     "миссисипи → мессисипе"
+    ],
+    "asr_terms_lost": [
+     "устьевые"
+    ],
+    "asr_sync_s": 0.19,
+    "check_by_ear": [
+     "Миссисипи",
+     "лопасть",
+     "устьевые",
+     "протоки",
+     "каротаже",
+     "фации"
+    ]
+   },
+   "prediction": "Скважина стоит на месте, а дельта идёт к морю. Что ляжет поверх глины?"
   }
  ],
  "loops": [
@@ -208,34 +285,42 @@ window.FACTS = {
   "kuznetsov.reef_deposits"
  ],
  "demo": {
-  "id": "latyshova_signs",
-  "chapter": "latyshova",
+  "id": "basarygin_kick",
+  "chapter": "basarygin",
   "format": "short",
-  "sec": 63.6,
+  "sec": 67.9,
   "check": {
    "voice": "onwK4e9ZLuTAKqWW03F9 (elevenlabs, облако, наружу уходит только текст сценария)",
    "fallback_voice": "ru_RU-dmitri-medium (piper)",
-   "wpm": 131.3,
-   "lufs": -16.1,
+   "wpm": 121.2,
+   "lufs": -16.2,
    "sync_max_s": 0.01,
    "sync_note": "по меткам слов: от начала слота фразы до её первого слова и от последнего звука до конца слота",
-   "asr_wer": 0.024,
-   "asr_note": "faster-whisper small, локально; слов 123, расхождений 3; синхрон по услышанным словам, фраз 11 из 12",
+   "asr_wer": 0.066,
+   "asr_note": "faster-whisper small, локально; слов 122, расхождений 8; синхрон по услышанным словам, фраз 12 из 12",
    "asr_errors": [
-    "излучение → излучения",
-    "у → —",
-    "песчаника → упещанника"
+    "пополз → попал",
+    "вверх → сверх",
+    "— → в",
+    "превентор → привентор",
+    "долото → долота",
+    "превентора → привентора",
+    "не → —",
+    "мгновенно → немгновенно"
    ],
-   "asr_terms_lost": [],
-   "asr_sync_s": 0.9,
+   "asr_terms_lost": [
+    "превентора",
+    "плашек"
+   ],
+   "asr_sync_s": 0.63,
    "check_by_ear": [
-    "сопротивление",
-    "нейтронные",
-    "гамма-излучение",
-    "песчаник",
-    "известняк"
+    "превентора",
+    "самоприток",
+    "ротора",
+    "плашек",
+    "приёмной"
    ]
   },
-  "prediction": "Если в песчанике вместо солёной воды нефть, станет ли сопротивление максимальным?"
+  "prediction": "Превентор закрывают сразу, пока долото бурит и насосы качают?"
  }
 };

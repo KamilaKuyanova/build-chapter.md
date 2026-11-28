@@ -58,4 +58,4 @@ python run.py rebuild <глава> video   # то же и ролики глав�
 python run_b.py all --videos --strict # курсы и ролики всех глав из готового слоя
 ```
 
-Порядок на тесте: `PLAYBOOK.md`.
+Порядок на тесте: `docs/PLAYBOOK.md`.
